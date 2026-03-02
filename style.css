@@ -1,0 +1,40 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #1a1a1a;
+    color: white;
+    font-family: 'Courier New', Courier, monospace;
+    overflow: hidden;
+}
+
+#ui-layer {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    z-index: 10;
+    pointer-events: none;
+}
+
+#ui-layer * {
+    pointer-events: auto;
+}
+
+button {
+    padding: 10px 20px;
+    background: #ff4757;
+    border: none;
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+    border-radius: 5px;
+}
+
+button:hover { background: #ff6b81; }
+
+.instructions {
+    margin-top: 10px;
+    font-size: 12px;
+    opacity: 0.7;
+}
+
+#status { font-size: 14px; margin: 5px 0; }

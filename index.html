@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MPR121 Music Visualizer</title>
+    <link rel="icon" href="data:,">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.4.1/p5.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.4.1/addons/p5.sound.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="ui-layer">
+        <h1>MPR121 Interactive Melodizer</h1>
+        <button id="connect-btn">Connect Arduino Nano ESP32</button>
+        <p id="status">Status: Disconnected</p>
+        <div class="instructions">
+            Key 0-3: Play/Record | Key 4-7: Loop | Key 8-11: Clear
+        </div>
+    </div>
+    <script src="sketch.js"></script>
+</body>
+</html>

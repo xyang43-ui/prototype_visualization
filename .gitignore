@@ -1,0 +1,14 @@
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Arduino build files
+build/
+*.hex
+*.elf
+*.bin
+
+# Other
+node_modules/
+.vscode/
+.idea/
