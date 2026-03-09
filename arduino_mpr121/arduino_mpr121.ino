@@ -30,9 +30,12 @@ void loop() {
     // 手动判断：如果数值小于阈值，说明被摸了
     bool isTouched = (filtered < TOUCH_THRESHOLD && filtered > 0);
 
-    // 只有在“状态发生变化”时才发送指令（防止长按狂刷屏）
+    // 只有在“状态发生变化”时才发送指令
     if (isTouched && !lastState[i]) {
       Serial.print("P:");
+      Serial.println(i);
+    } else if (!isTouched && lastState[i]) {
+      Serial.print("R:");
       Serial.println(i);
     }
 
